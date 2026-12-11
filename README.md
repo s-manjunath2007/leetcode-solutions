@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # LeetCode Solutions — Java
 
 Personal LeetCode practice repository containing Java solutions and brief documentation.
@@ -43,3 +44,19 @@ java Solution
 ```
 
 The local Java files include `main()` methods for testing. Remove the `main()` method when submitting the solution to LeetCode.
+=======
+# LeetCode Solutions
+
+**Name:** S. Manjunatha
+
+**Roll Number:** R25EQ071
+
+Personal LeetCode practice log — part of B25GE0101 portfolio.
+
+## Table of Contents
+
+- Arrays & Strings
+- Basic Algorithms
+- Stacks
+- Linked Lists
+>>>>>>> 90f15366bcc84f42a25cf03507c9cf1a452b9b7e
